@@ -1,0 +1,8 @@
+{
+  "name": "rightmywork-review",
+  "version": "1.4.3",
+  "description": "Second-pass review of an edited manuscript, in Word or the Claude app: word-review checks the earlier editing and records each correction as a tracked change with a comment; word-devreview adds the developmental review; the style skills hold the rules of each style guide.",
+  "author": {
+    "name": "RightMyWork"
+  }
+}

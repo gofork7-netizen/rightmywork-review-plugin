@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "rightmywork": {
+      "type": "http",
+      "url": "https://api.rightmywork.com/mcp"
+    }
+  }
+}
