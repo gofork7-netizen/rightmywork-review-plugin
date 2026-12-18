@@ -1,13 +1,8 @@
----
-name: style-ieee
-description: IEEE rule card for word-review. Not a review: word-review reads it when the document follows IEEE.
----
-
-# IEEE (IEEE Editorial Style Manual for Authors)
+# IEEE (Editorial Style Manual for Authors, 2024, and Reference Guide, 2025)
 
 The manual in hand for this style does not cover every part of this card. Where the manual is silent, query a departure from the document's own dominant form and never change text on a guess.
 
-Source: IEEE Editorial Style Manual for Authors (updated 29 July 2024), which covers headings, citations in the text, captions, equations, numbers, units and usage but sets no reference-entry forms; the IEEE Reference Guide was not in hand. Not on this card: title-page matter (bylines, membership grades, first footnote, biographies), and the inclusive-language and abbreviation lists.
+Source: IEEE Editorial Style Manual for Authors (updated 29 July 2024), which covers headings, captions, equations, numbers, units and usage, and the IEEE Reference Style Guide for Authors (version of 28 March 2025), here the Reference Guide, which sets the citations in the text and the reference entries and is followed where the two differ on them. Not on this card: the guide's forms for patents, standards, datasets, software, government documents and other rarer sources, and its lists of abbreviations; title-page matter (bylines, membership grades, first footnote, biographies); and the inclusive-language and abbreviation lists.
 
 ## Checked rules
 
@@ -17,15 +12,16 @@ Source: IEEE Editorial Style Manual for Authors (updated 29 July 2024), which co
 - Spelling follows the document's English setting (in place of the manual's Spelling section, which changes every British spelling to American): a US English paper takes American spelling (colour to color, analyse to analyze, organisation to organization), the first spelling of the main entry in Merriam-Webster, and where it is not certain which form the dictionary lists first, nothing changes and a query is placed; a UK English paper keeps British spelling. Either way, each word takes one form throughout: make a paper that mixes them follow its dominant form (Spelling).
 
 ### In-text citations
-- Write "in [3]", not "in reference [3]" or "in Ref. [3]" (References). The manual shows citations as bracketed numbers on the line but states no rule for converting another numeric form, and the IEEE Reference Guide was not in hand: query a document that cites by superscript or another numeric form, never convert it.
+- A citation is a number on the line in square brackets, inside the punctuation (Reference Guide, References in Text). Write "in [3]", not "in reference [3]" or "in Ref. [3]" (References). A document that cites by superscript or another numeric form departs from this throughout: query it once, never convert it.
 - IEEE removes an author's name placed before a reference number unless the name is needed to understand the sentence. That is a judgment: query it, never delete the name (References).
 - A year used to identify a reference in the text ("the 2019 study [4]") is removed unless the date matters to the subject. Query it (References).
-- Put a locator inside the brackets after the number and a comma: [4, Fig. 3], [4, eq. (2)], [4, Sec. II], [4, Th. 1.2], [4, Ch. 5], in place of wording such as "in Fig. 3 of reference [4]" (References).
+- Put a locator inside the brackets after the number and a comma: [4, Fig. 3], [4, eq. (2)], [4, Sec. II], [4, Th. 1.2], [4, Ch. 5], in place of wording such as "in Fig. 3 of reference [4]" (References). The Reference Guide writes [3, Thm. 1], [3, Sect. 4.5] and `[3, pp. 5–10]`: leave either abbreviation, held the same through the paper.
 - Each reference number stands for one work; one number may never cover a group of works. Splitting a group means renumbering: query it (References).
 - A work listed twice to cite different pages or parts should be one entry, with the parts given in the text citations. Query it; do not merge entries (References).
 - Where an author of a reference is named in the text, check the spelling against the reference list (References).
-- Several reference numbers in one citation: the manual's own sample writes each in its own brackets, separated by commas, as in [2], [5], [9], but states no rule, and the form rests otherwise on a university guide. Query a form that departs from the document's dominant one, such as [2, 5, 9]; do not rewrite it (References).
-- A range of reference numbers takes an en dash, not a hyphen (The En, Em, or Two-Em Dash). Whether each number has its own brackets, as in `[2]–[5]`, or the range shares one pair, as in `[2–5]`, has no IEEE source in hand: the bracket form rests on a university guide. Query a departure from the document's dominant form. The manual sets no rule on when consecutive numbers become a range; its own sample keeps three apart.
+- Several reference numbers in one citation each have their own brackets, separated by commas: [2, 5, 9] becomes [2], [5], [9] (Reference Guide, References in Text).
+- A range of reference numbers is written out, with no dash: `[1]–[4]` and `[1–4]` become [1], [2], [3], [4] (Reference Guide, References in Text). This replaces the en dash the Editorial Style Manual allowed between reference numbers. Two numbers in one bracket may instead be an interval, as in a scale of `[1–5]`: leave that. A range inside a reference manager's field is a query, made once for the paper, since the plug-in would write it back.
+- Where the text names the authors of a work with three or more, the first name is followed by et al., as in Wood et al. [7] (Reference Guide, References in Text).
 - The Abstract carries no numbered reference citations, equations or footnotes. Query any it holds (Abstract).
 - Notes and phrases such as "For example" do not belong in the reference list; they move into the text or a footnote, as in "For example, see [12]." Query them (References).
 - Refer to sections as "Section IV", "Section IV-C" or "Section IV-C2": capitalize Section, never write "Subsection", and put no full stop between the parts (Text Section Headings).
@@ -33,14 +29,24 @@ Source: IEEE Editorial Style Manual for Authors (updated 29 July 2024), which co
 
 ### Reference list
 - The References heading is a primary heading that is never numbered, even when the other headings are (Text Section Headings).
-- Reference-entry details have no checked source on this card. Query a departure from the list's own dominant form; never correct an entry to a form of your own.
+- List the names of all authors, up to six. For a work with more than six, give the first author followed by et al. Where an entry gives et al. for a work with six authors or fewer, take the names from the work's own record (rule 11 in the main file), write them in as a tracked change, and name the record in the comment. If no record gives the names, leave et al. as it is (Reference Guide, Style).
+- Each entry begins with its number in square brackets, and one number stands for one work. Ibid. and op. cit. do not belong in the list: query either, since removing it renumbers the list (Reference Guide, Citing Parts of a Reference, Style).
+- Write an author's or editor's initials before the surname, as in A. B. Surname, with no comma before Jr., Sr. or III (Reference Guide, Style).
+- An entry ends with a full stop, one that ends with a DOI included. An entry that ends with a URL takes none. An access date and a DOI come before the URL, in this order: Accessed: Feb. 1, 2019. doi: 10.1234/abc. [Online]. Available: URL (Reference Guide, Style, Notes About Online References).
+- A journal article: A. B. Author, “Title of paper,” Abbrev. Title of Journal, vol. 4, no. 2, pp. `10–20`, Mar. 2019, doi: 10.1234/abc. (Reference Guide, Periodicals).
+- A book: A. B. Author, Title, 2nd ed. City, Country: Publisher, year. A city in the United States gives its state too, as in Cambridge, MA, USA (Reference Guide, Books).
+- A chapter in an edited book: A. B. Author, “Title of chapter,” in Title of Book, C. D. Editor, Ed., City, Country: Publisher, year, pp. `10–20`. Two or more editors are Eds. (Reference Guide, Books).
+- A thesis has its title in double quotation marks, then M.S. thesis, Ph.D. thesis or Ph.D. dissertation as its author calls it, the department, the university with its place, and the year (Reference Guide, Theses and Dissertations).
+- A web page: A. B. Author. “Page title.” Website title. Accessed: Feb. 1, 2019. [Online]. Available: URL (Reference Guide, Websites).
+- An entry with no date takes (n.d.) where the date would stand (Reference Guide, Style).
+- Correct an entry whose parts are all there but are set in another form. A part that is missing, such as an issue number, a place or an access date, is a query, unless the work's own record gives it (rule 11 in the main file); never guess one (Reference Guide, Style).
 
 ### Numbers and statistics
 - Use numerals for numbers with units. Otherwise spell out numbers below 11 and use numerals from 11, and spell out a number that begins a sentence. Where a number below 11 is paired in one phrase with a number from 11 up, both take numerals, as in between 4 and 12 trials (Math).
 - Write zeroth, first and second rather than the figure with a suffix, and form an ordinal on a symbol with a th suffix, as in mth. The manual sets nothing for larger ordinals or for ordinals in names and references: leave those (Math, Editing Philosophy).
 - Always write a percentage as a number with the % sign, and repeat the sign in lists and ranges (Percentages and Decimals).
 - In a range, give the unit once, after the last number, unless the units differ. The percent sign is the exception: it is repeated (Ranges With Units, Percentages and Decimals).
-- Use an en dash for a range of values, pages, reference numbers, figure citations and academic years, between paired names, and for opposites (`transmit–receive`) (The En, Em, or Two-Em Dash).
+- Use an en dash for a range of values, pages, figure citations and academic years, between paired names, and for opposites (`transmit–receive`) (The En, Em, or Two-Em Dash).
 - After "from", write "to", never a dash: from 4 to 40 (The En, Em, or Two-Em Dash).
 - In the text, write dates in international form with the month spelled out: 3 March 2020. This does not apply to the references (Dates).
 - In a quantity in the tens or hundreds of thousands, separate the thousands with a thin space, never a comma; four-digit numbers stay closed up. The manual says nothing on longer numbers: query those. Leave identifiers as written: standard, part, model and report numbers, years and pages (Math, Editing Philosophy).

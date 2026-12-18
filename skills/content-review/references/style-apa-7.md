@@ -1,8 +1,3 @@
----
-name: style-apa-7
-description: APA 7 rule card for word-review. Not a review: word-review reads it when the document follows APA 7.
----
-
 # APA 7 (Publication Manual of the American Psychological Association, 7th edition)
 
 Source: Publication Manual of the American Psychological Association, 7th edition; section numbers in parentheses are the manual's. Not on this card: bias-free language, grammar and usage, title page, abstract, running head, fonts, margins and line spacing, research reporting standards, lists, hyphenation, gene and chemical names, permissions.

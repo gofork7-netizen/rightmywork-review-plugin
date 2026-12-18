@@ -1,8 +1,3 @@
----
-name: style-chicago-18-notes-bibliography
-description: Chicago 18 notes-bibliography rule card for word-review. Not a review: word-review reads it when the document follows Chicago notes-bibliography.
----
-
 # Chicago Manual of Style, 18th edition: notes and bibliography
 
 Source: The Chicago Manual of Style, 18th edition (chapters 13 and 14, and the parts of chapters 2, 3, 8, 9 and 12 that govern citations). Not on this card: Chicago's general text rules (numbers, punctuation, spelling, capitalisation and quotations in running text) and the author-date system.

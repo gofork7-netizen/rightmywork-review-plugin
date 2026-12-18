@@ -1,8 +1,3 @@
----
-name: style-ama-11
-description: AMA 11 rule card for word-review. Not a review: word-review reads it when the document follows AMA.
----
-
 # AMA Manual of Style, 11th edition
 
 Source: AMA Manual of Style, 11th ed. (plain-text extract). Not on this card: nomenclature (drugs, genes, organisms), legal references, SI conversion tables, ethics and editorial policy, and the word-usage lists.

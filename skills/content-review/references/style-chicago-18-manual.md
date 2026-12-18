@@ -1,13 +1,8 @@
----
-name: style-chicago-18-manual
-description: Chicago 18 text rule card for word-review. Not a review: word-review reads it when the document follows Chicago 18 or is a trade book in US English.
----
-
 # The Chicago Manual of Style, 18th edition: text rules
 
 Source: The Chicago Manual of Style, 18th edition (University of Chicago Press, 2024), chapters 6 (punctuation), 7 (spelling, distinctive treatment of words, compounds), 8 (names, terms and titles of works), 9 (numbers), 10 (abbreviations) and 12 (quotations and dialogue), with §2.22 and §2.63 for headings. Not on this card: source citations, notes and bibliographies (the citation card), indexes, grammar and usage (chapter 5), other languages (chapter 11), mathematics, tables, production and design.
 
-Scope: the rules for the text itself in books (General Nonfiction, Fiction) in US English, and the text rules for any US English document; where a citation style's own card speaks (its numbers, quotations, headings), that card wins. Where the manual allows a choice, the document is held to its own dominant form. In a trade book a comment never cites a section number (word-review SKILL.md); the section numbers here are for the reviewer.
+Scope: the rules for the text itself in books (General Nonfiction, Fiction) in US English, and the text rules for any US English document; where a citation style's own card speaks (its numbers, quotations, headings), that card wins. Where the manual allows a choice, the document is held to its own dominant form. In a trade book a comment never cites a section number (SKILL.md); the section numbers here are for the reviewer.
 
 ## Spelling and word forms
 
@@ -102,7 +97,7 @@ Scope: the rules for the text itself in books (General Nonfiction, Fiction) in U
 - When quoted speech ends in a question mark or exclamation point where a comma or period would go, drop the comma or period (“Ready?” he asked.) (§6.134, §12.41).
 - Separate a speaker tag (said, asked, replied, wrote and the like) from the quotation with a comma, wherever the tag stands; a tag that introduces the quotation takes a comma or, less often, a colon; a quotation introduced by a grammatically complete sentence normally takes a colon, though a block quotation may follow a period where the document does so consistently (§6.43, §12.14, §12.16, §12.17, §12.41).
 - A quotation introduced by that, whether or if, or one that is part of the sentence's syntax, takes no introductory comma and begins with a lowercase letter unless its first word is a proper noun; a quotation in a looser relation to the sentence (her motto “Measure twice”) or words reproduced as they were written keep their capital; in doubt, keep it (§6.43, §12.15, §12.18, §12.19).
-- Reproduce quoted wording exactly; only these changes are allowed: single and double marks swapped to fit, curly marks imposed, a hyphen or en dash used as a dash made a closed em dash, the first letter's case changed to fit the sentence, and the final mark adjusted; a typographic error inside a quotation is corrected only where the document proves it a transcription error, never in an older work or a manuscript, and always with a comment, never silently (§12.7; word-review SKILL.md Step 5).
+- Reproduce quoted wording exactly; only these changes are allowed: single and double marks swapped to fit, curly marks imposed, a hyphen or en dash used as a dash made a closed em dash, the first letter's case changed to fit the sentence, and the final mark adjusted; a typographic error inside a quotation is corrected only where the document proves it a transcription error, never in an older work or a manuscript, and always with a comment, never silently (§12.7; SKILL.md Step 5).
 - A block quotation and an epigraph take no enclosing quotation marks; quotations inside a block take double marks; a quotation moved from run-in to block loses its outer marks and has its inner ones changed (§12.31, §12.35).
 - A quotation or a speech running over several paragraphs takes an opening mark at the start of each paragraph and a closing mark only at the end of the last (§12.32, §12.45).
 - A change of speaker usually starts a new paragraph; some works deliberately run speakers together without paragraph changes: query, never split a paragraph (§12.40, §12.48).
@@ -110,9 +105,9 @@ Scope: the rules for the text itself in books (General Nonfiction, Fiction) in U
 - Show interrupted speech with an em dash inside the closing mark, which alone ends the speech, with no comma or period added after it; a speaker tag that follows continues the sentence in lowercase (`“Wait, I only—” he began`), other narration starts a new sentence, and where the narrator breaks into a speech the dashes go outside the quotation marks (§12.42, §6.93, §6.95).
 - Faltering or trailing speech is usually shown with an ellipsis and a break with an em dash: keep the author's choice of mark and correct only what surrounds it: in fiction add no period after an ellipsis that ends a complete sentence, and put no comma between an ellipsis and the closing mark before a tag; stuttering is usually shown with hyphens (“I w-want to go”) (§12.42 to §12.44).
 - Yes, no, where, how and why used alone take quotation marks only as quoted dialogue; indirect speech takes none (§12.47, §12.53).
-- Parentheses inside dialogue are best avoided, since they can read as the narrator's words, and the manual suggests dashes; but dialogue punctuation belongs to the character: query, do not change (§12.52; word-review SKILL.md).
+- Parentheses inside dialogue are best avoided, since they can read as the narrator's words, and the manual suggests dashes; but dialogue punctuation belongs to the character: query, do not change (§12.52; SKILL.md).
 - Mark an omission from a quotation with an ellipsis; ellipses are normally not used before the first or after the last word quoted unless the sentence is deliberately incomplete, but never delete one there, since the original is not in hand: query; when the omission follows a complete sentence, keep that sentence's period before the ellipsis (§12.59, §12.61, §12.62).
-- Words added to a quotation go in square brackets, never in parentheses, and never in a way that changes its meaning; [sic] is used only where a mistake in the original needs flagging, and italics added for emphasis must be declared; since the original is not in hand, change parentheses to brackets only where the document itself shows the words are the author's insertion, and never add or remove [sic] or an italics note: query (§12.71 to §12.73; word-review SKILL.md Step 5).
+- Words added to a quotation go in square brackets, never in parentheses, and never in a way that changes its meaning; [sic] is used only where a mistake in the original needs flagging, and italics added for emphasis must be declared; since the original is not in hand, change parentheses to brackets only where the document itself shows the words are the author's insertion, and never add or remove [sic] or an italics note: query (§12.71 to §12.73; SKILL.md Step 5).
 
 ## Numbers and dates
 
@@ -121,7 +116,7 @@ Scope: the rules for the text itself in books (General Nonfiction, Fiction) in U
 - Spell out a number that begins a sentence, or recast the sentence; if another number of the same category follows, spell out only the first or reword; Chicago leaves and out of spelled numbers (one hundred twenty); a year, which may now begin a sentence, and a term that mixes letters and numerals (5G) stay as they are (§9.5).
 - Keep numbers of one category in one form in the same context: if any needs numerals, use numerals for all in that category; numbers of different categories may differ (§9.7).
 - Ordinals follow the same rules (the fifth floor, the 112th day), with nd and rd (not d), and their letters are not superscript (§9.6).
-- Write percentages in numerals, except at the start of a sentence; the word percent is generally used in nontechnical text (7 percent) and the symbol % is more common in scientific and statistical text: keep a document's one consistent form, and make a document that mixes them consistent (§9.20; word-review SKILL.md D).
+- Write percentages in numerals, except at the start of a sentence; the word percent is generally used in nontechnical text (7 percent) and the symbol % is more common in scientific and statistical text: keep a document's one consistent form, and make a document that mixes them consistent (§9.20; SKILL.md D).
 - Write decimal fractions in numerals, with a zero before the decimal point for a quantity less than one (0.4), except where a quantity cannot be more than 1, as a probability, or lies between minus 1 and 1, as a correlation coefficient: there the zero is typically left out (p < .01) (§9.21).
 - Spell out an isolated whole amount of money of one hundred or less (forty dollars) and use numerals with the symbol for others ($245); add zeros and a decimal point to whole amounts only beside fractional ones (§9.22).
 - Use commas between groups of three digits in numerals of one thousand or more, but not in page or line numbers, addresses or four-digit years; scientific writing often leaves them out of four-digit numbers: keep its consistent form (§9.56).
@@ -137,8 +132,8 @@ Scope: the rules for the text itself in books (General Nonfiction, Fiction) in U
 
 ## Abbreviations
 
-- Spell out a less familiar abbreviation at its first use, with the short form after it, usually in parentheses; abbreviations readers know as words need no expansion; the manual's limit of about five uses in an article or chapter is advice to writers, so never remove an author's abbreviation for low use; an abbreviation spelled out again in a new chapter or after a long gap is allowed: leave it (§10.3; word-review SKILL.md F).
-- An abbreviation should not be offered once and never used again, except as an alternative name better known to some readers: query one that is, and never delete it (§10.3; word-review SKILL.md F).
+- Spell out a less familiar abbreviation at its first use, with the short form after it, usually in parentheses; abbreviations readers know as words need no expansion; the manual's limit of about five uses in an article or chapter is advice to writers, so never remove an author's abbreviation for low use; an abbreviation spelled out again in a new chapter or after a long gap is allowed: leave it (§10.3; SKILL.md F).
+- An abbreviation should not be offered once and never used again, except as an alternative name better known to some readers: query one that is, and never delete it (§10.3; SKILL.md F).
 - In nontechnical text put periods in abbreviations that end in a lowercase letter (Rev., approx., misc.) and after initials for given names, with a space between initials (R. J. Mendes); use none for a whole name in initials or for abbreviations with two or more capitals (NGO, DVD, BSc); no period either for units of measure in technical text and symbols (11 km), for the French contractions Mme and Mlle, or for the few degrees that end in a lowercase letter (§10.4, §10.14, §10.18).
 - Chicago recommends US without periods and now permits it as a noun; U.S. belongs to works that use traditional state abbreviations; hold the document to one form (§10.4, §10.37).
 - Close up the letters of an initialism or acronym, and prefer the all-capital form unless the dictionary gives it otherwise; in the sciences a standard mixed or lowercase form (siRNA, cDNA) stays as it is (§10.5, §10.6).
@@ -172,7 +167,7 @@ Scope: the rules for the text itself in books (General Nonfiction, Fiction) in U
 - Keep the spelling and hyphenation of a work's title as printed, whatever the document's own style (§8.167).
 - After so-called, quotation marks are not needed, yet they may single out part of a phrase: do not add or remove them; spaces either side of a slash are allowed where a term beside it is an open compound: keep the document's practice (§7.62, §6.113).
 - The occasional hyphen after a prefix, added for clarity or as the author's preference, stays (§7.96, section 4).
-- In fiction, never correct dialect, fragments or idiom inside a character's speech, and spell interjections and sounds that are not in the dictionary as the author invents them (word-review SKILL.md; §7.31).
+- In fiction, never correct dialect, fragments or idiom inside a character's speech, and spell interjections and sounds that are not in the dictionary as the author invents them (SKILL.md; §7.31).
 - A speaker tag with a verb that only suggests speech (giggled, groaned) is the author's choice: at most a query (§12.41).
 - Whether a repeated stuttered first word is capitalized is the author's choice; only make it consistent (§12.44).
 - Dialogue without quotation marks, set as in a play, or opened by an em dash is a deliberate style: keep it (§12.48).

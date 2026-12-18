@@ -1,13 +1,8 @@
----
-name: style-new-oxford
-description: New Oxford Style Manual rule card for word-review. Not a review: word-review reads it when the document follows the New Oxford Style Manual.
----
-
 # New Oxford Style Manual: text rules
 
 Source: New Oxford Style Manual (Oxford University Press, copyright 2003, 2012, 2016), Part I, New Hart's Rules (its second edition, 2014), chapters 3 to 11 and 15.1. Not on this card: notes, references and citations (the citation card), indexes, grammar, legal and scientific style, tables, production and design.
 
-Scope: the rules for the text itself in books (General Nonfiction, Fiction) in UK English, and the text rules for any UK English document; where a citation style's own card speaks (its numbers, quotations, headings), that card wins. Where the manual allows a choice, the document is held to its own dominant form. In a trade book a comment never cites a section number (word-review SKILL.md); the section numbers here are for the reviewer.
+Scope: the rules for the text itself in books (General Nonfiction, Fiction) in UK English, and the text rules for any UK English document; where a citation style's own card speaks (its numbers, quotations, headings), that card wins. Where the manual allows a choice, the document is held to its own dominant form. In a trade book a comment never cites a section number (SKILL.md); the section numbers here are for the reviewer.
 
 ## Spelling and word forms
 
@@ -54,7 +49,7 @@ Scope: the rules for the text itself in books (General Nonfiction, Fiction) in U
 
 ## Italics
 
-- Italicize the titles of free-standing works: books, periodicals, plays, films, television and radio series, albums, long poems, paintings and other works of art, operas, and digital resources such as ebooks, apps, video games and podcasts; branded board and card games are roman with no quotation marks (§7.2.3, §8.2.2).
+- Italicize the titles of free-standing works: books, periodicals, plays, films, television and radio series, albums, long poems, paintings and other works of art, operas, and digital resources such as ebooks, apps, video games and podcasts; branded board and card games are usually roman with no quotation marks (§7.2.3, §8.2.2).
 - Set the title of an item within a larger work (chapter, article, essay, short story, short poem, song, episode) in roman within single quotation marks, and the names of sacred texts in roman with no quotation marks (§8.2.2, §7.2.3, §7.3).
 - Italicize the names of individual ships and vehicles but not their types, models or makes; use no article before a prefix such as HMS (§5.16).
 - Italicize a word or phrase still felt as foreign; a naturalized word is usually roman; treat each word one way throughout, following a current dictionary; keep italic on a naturalized word that stands among less assimilated foreign words, or that is spelled like an English word; a work for specialists may set its field's terms in roman; foreign proper names, and a translation or gloss, are roman (§7.2.2).
@@ -110,7 +105,7 @@ Scope: the rules for the text itself in books (General Nonfiction, Fiction) in U
 - Join the ends of a range with an en rule; where the text elides, keep every digit that changes, keep both digits of a number in the teens (`213–17`), and never elide dates across a century (`1898–1904`) or a span in BC (§11.1.4).
 - Spell out simple fractions in running text (three-fifths); put a zero before the point of a decimal below one (0.5), but for a quantity that can never exceed one follow the author's form (§11.1.6).
 - Put a currency symbol before the figures with no space (£250); write an amount in pence as 75p, not £0.75, and a mixed amount with no p (£12.40, not £12.40p); use .00 only beside amounts that have pence (§11.2.3).
-- Times of day are a matter of editorial style: words are customary for whole hours and parts of hours (half past six), and o'clock goes only with an exact hour in words, never with a.m. or p.m.; write a.m. and p.m. in lower case with two points, only with figures (6 p.m., not 6.00 p.m.), though a document that consistently omits the points keeps its form; separate hours and minutes with a full point or a colon, one way throughout (§11.3, §10.2.5).
+- Times of day are a matter of editorial style: words are customary for whole hours and parts of hours (half past six), and o'clock goes only with an exact hour in words, never with a.m. or p.m.; write a.m. and p.m. in lower case with two points, only with figures; for a round hour the manual prefers 6 p.m. to 6.00 p.m., but a document that writes 6.00 p.m. throughout keeps it, as does one that consistently omits the points; separate hours and minutes with a full point or a colon, one way throughout (§11.3, §10.2.5).
 - Write dates as day, month, year with no internal punctuation (4 March 2019), in cardinal figures with no -st, -nd, -rd or -th; a day without its month may be ordinal (on the 9th); where a weekday before a date is set off by a comma, a second comma follows the date when the sentence runs on (On Monday, 4 March 2019, the office opened), and a document that consistently sets no comma there keeps its form; no comma between month and year (§11.5).
 - Spell out the names of days and months in running text (abbreviate them only in notes or where space is short); a month standing alone is always spelled out; use no all-figure dates in running text, except a date that has become the name of an event (§10.2.6, §11.5).
 - Write a decade as the 1990s or the nineties, never with an apostrophe before the s or as '90s; two decades are the 1970s and 1980s (§11.6.1, §11.1.5).
@@ -124,7 +119,7 @@ Scope: the rules for the text itself in books (General Nonfiction, Fiction) in U
 - Write initialisms and acronyms of two or more capitals with no points, closed up (UK, EU); lower-case abbreviations of units and measures take no points (km, mph), apart from non-technical forms such as in., gal., min. and sec.; a.m., p.m., e.g., i.e., etc., c., p. and vol. keep their points; points in capital initialisms are a US style (§10.2.4, §10.2.5, §10.2.1, §10.6).
 - A lower-case abbreviation cannot begin a sentence in running text (§10.2.5, §10.6).
 - Write e.g. and i.e. in lower-case roman with two points and no space, with no comma after them, and with a comma, colon or dash before them (§10.6, §4.3.8).
-- Write etc. and et al. in roman with a full point; do not use etc. after a single item, after and, or at the end of a list begun with e.g., such as, including or for example (§10.6, §15.1.2).
+- Write etc. and et al. in roman with a full point; etc. after a single item is best avoided: query it, never delete it; do not use etc. after and, or at the end of a list begun with e.g., such as, including or for example (§10.6, §15.1.2).
 - Choose a or an by how the abbreviation is said, not how it is spelled (an NGO, a UN report); form its plural with s and no apostrophe (NGOs), though a single letter may take one for clarity; its possessive takes 's (§10.4, §10.5).
 - Write a person's initials with a point and a space after each (A. B. Author); a name given wholly in initials has points but no spaces; a person known by free-standing initials has neither; degrees and honours after a name usually take no points (PhD, MA), with a comma before the first, but a document that consistently writes them with points, or consistently drops the first comma, keeps its form; do not combine Mr, Mrs, Ms or Dr with another title (§6.1.1, §6.1.4, §10.2.6).
 - Use an ampersand only in established combinations and in names that use it (§10.2.2).

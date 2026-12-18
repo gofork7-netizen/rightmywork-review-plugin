@@ -3,7 +3,7 @@
 Read this when the document reports any number with meaning: percentages, counts with a base, means and
 SDs, test statistics, model tables, financial ratios, indices, forecasts, equations. A qualitative
 document that reports counts (participants, themes) still gets the arithmetic checks. Where this does
-not apply, the report says so and why; it is never skipped in silence.
+not apply, your notes say so and why, and the user is told when they ask about the calculations.
 
 ## Two rules govern every check
 

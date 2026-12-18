@@ -124,7 +124,11 @@ Present is not sufficient; sufficient to act on is.
   from findings, each with who should act.
 - **A single chapter**: judge it against its job in the whole work; ask for the thesis's aims and
   questions if the chapter's job depends on them; a chapter that cites the thesis's other parts is
-  never faulted for their absence from the file. M2 traces only the links this chapter carries.
+  never faulted for their absence from the file. M2 traces only the links this chapter carries. A chapter
+  in an edited book stands on its own: judge its own question and conclusion, and its fit to the book's
+  theme.
+- **Conference paper**: judged as a journal article within its shorter limit.
+- **Grant application**: judged as a proposal, against the funder's criteria.
 - **A revision answering reviewers**: every reviewer point answered in the text or argued against;
   nothing new introduced without saying so.
 

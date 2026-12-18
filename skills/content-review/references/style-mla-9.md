@@ -1,8 +1,3 @@
----
-name: style-mla-9
-description: MLA 9 rule card for word-review. Not a review: word-review reads it when the document follows MLA 9.
----
-
 # MLA 9 (MLA Handbook, 9th edition)
 
 Source: MLA Handbook, 9th edition. Not on this card: page layout (margins, type, spacing, running head, title page, hanging indent), inclusive language, when a borrowing needs a citation, annotated bibliographies, non-print projects, and the rarer source types in the handbook's appendix 2.

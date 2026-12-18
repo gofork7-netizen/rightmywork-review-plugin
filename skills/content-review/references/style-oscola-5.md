@@ -1,8 +1,3 @@
----
-name: style-oscola-5
-description: OSCOLA 5 rule card for word-review. Not a review: word-review reads it when the document follows OSCOLA.
----
-
 # OSCOLA, 5th edition
 
 Source: OSCOLA, The Oxford University Standard for Citation of Legal Authorities, 5th edition (Faculty of Law, University of Oxford). Not on this card: most international sources (UN documents, ICJ, WTO, arbitral and other tribunals), yearbook and manuscript reports, books of authority, encyclopedias and dictionaries, Welsh, Scottish and Northern Irish bills.

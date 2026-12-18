@@ -1,8 +1,3 @@
----
-name: style-chicago-18-author-date
-description: Chicago 18 author-date rule card for word-review. Not a review: word-review reads it when the document follows Chicago author-date.
----
-
 # Chicago Manual of Style, 18th edition: author-date
 
 Source: The Chicago Manual of Style, 18th edition (chapters 13 and 14, and the parts of chapters 2, 3, 8, 9 and 12 that govern citations). Not on this card: Chicago's general text rules (numbers, punctuation, spelling, capitalisation and quotations in running text) and the notes-bibliography system.
@@ -100,7 +95,7 @@ Source: The Chicago Manual of Style, 18th edition (chapters 13 and 14, and the p
 - Never drop Press from the name of a university press; University may be shortened to Univ. only if done throughout (§14.33).
 - Do not translate any part of a non-English publisher's name (§14.35).
 - For a self-published book with no imprint, write "published by the author" in place of the publisher (§14.36).
-- Chapter in an edited book: Author, Alex. 2020. "Chapter Title." In Book Title, edited by Sam Editor. Publisher. Give no page range for the chapter; the 17th edition required one (§13.109).
+- Chapter in an edited book: Author, Alex. 2020. "Chapter Title." In Book Title, edited by Sam Editor. Publisher. A page range for the chapter is no longer required, as it was in the 17th edition: do not add one, and do not delete one the author gave (§13.109).
 - Do not list chapters of one edited book as short entries cross-referred to the book; the author-date list gives the book as a whole. Query a list built that way (§14.10).
 - Journal article: Author, Alex. 2020. "Article Title." Journal Title 12 (3): `45–67`. https://doi.org/... The volume follows the italic journal title with no punctuation, and the issue goes in parentheses (§13.110, §14.70).
 - Where a month or season is given with volume and issue, write the issue after a comma with no., and the month or season in parentheses: Journal Title 12, no. 3 (Spring): `45–67` (§13.110).
